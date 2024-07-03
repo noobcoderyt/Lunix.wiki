@@ -56,3 +56,6 @@ Here is a list of all the commands in detailed order:-
 - `.beg` - Gives random amount of Lunuks.
 - `.give <user>` - Gives Lunuks to a user.
 - `.bet <amount>` - Bets an amount. If you win then your amount is doubled, if you lose then the amount is decreased from your account.
+- `.lb` or `.leaderboard` - See the leaderboard
+- `.buy <stock> <amount>` Buy a stock
+- `.sell <stock> <amount>` Sell a stock
